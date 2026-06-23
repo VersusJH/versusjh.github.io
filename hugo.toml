@@ -7,7 +7,7 @@ theme = "LoveIt"
 title = "versus' crossroad"
 
 # language code ["en", "zh-CN", "fr", "pl", ...]
-languageCode = "en"
+locale = "en"
 # language name ["English", "简体中文", "Français", "Polski", ...]
 languageName = "English"
 # whether to include Chinese/Japanese/Korean
@@ -420,7 +420,7 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
         numPosts = 10
         appId = ""
         # automatically adapt the current theme i18n configuration when empty
-        languageCode = ""
+        locale = ""
       #  Telegram comments config
       [params.page.comment.telegram]
         enable = false
@@ -590,14 +590,14 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
 # Permalinks config
 [Permalinks]
   # posts = ":year/:month/:filename"
-  posts = ":filename"
+  posts = ":contentbasename"
 
 # Privacy config
 [privacy]
   #  privacy of the Google Analytics (replaced by params.analytics.google)
   [privacy.googleAnalytics]
     # ...
-  [privacy.twitter]
+  [privacy.x]
     enableDNT = true
   [privacy.youtube]
     privacyEnhanced = true
