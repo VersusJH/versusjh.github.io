@@ -1,0 +1,9 @@
+{
+    "frontMatter.content.pageFolders": [
+        {
+            "title": "posts",
+            "path": "[[workspace]]/content/posts"
+        }
+    ],
+    "frontMatter.git.enabled": true
+}
