@@ -1,1 +1,9 @@
-{}
+{
+  "static": {
+    "unauthorizeddownloads.png": {
+      "alt": "",
+      "caption": "News warning that Nintndo is answering Unauthorized Downloads",
+      "title": ""
+    }
+  }
+}
